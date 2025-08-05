@@ -1,7 +1,7 @@
 {
   "name": "linxai-ios-developer-application",
   "version": "1.0.0",
-  "description": "iOS开发者账号申请页面 - 灵思纪元科技",
+  "description": "iOS开发者账号申请页面 - 昆明畅享星空网络科技有限公司",
   "main": "ios-developer-application.html",
   "scripts": {
     "dev": "npx serve .",
@@ -9,7 +9,7 @@
     "start": "npx serve ."
   },
   "keywords": ["ios", "developer", "application", "linxai", "static"],
-  "author": "LinXAI Technology Co.,Ltd",
+  "author": "昆明畅享星空网络科技有限公司",
   "license": "MIT",
   "devDependencies": {
     "serve": "^14.2.1"
